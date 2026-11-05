@@ -1,6 +1,9 @@
 package com.utxicotepec.menusandroid
 
 import android.os.Bundle
+import android.view.Menu
+import android.view.MenuInflater
+import android.view.MenuItem
 import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
@@ -28,7 +31,29 @@ class Hoja1OpcionesActivity : AppCompatActivity() {
         txtResultado = findViewById(R.id.txtResultado)
 
         // ZONA A: aquí van las instrucciones del tutorial que van dentro de onCreate
+
+    }
+    // ZONA B: aquí van las funciones del tutorial que van FUERA de onCreate
+
+    override fun onCreateOptionsMenu(menu: Menu): Boolean {
+        val inflater: MenuInflater = menuInflater
+        inflater.inflate(R.menu.menu_hoja1, menu)
+        return true
     }
 
-    // ZONA B: aquí van las funciones del tutorial que van FUERA de onCreate
+    override fun onOptionsItemSelected(item: MenuItem): Boolean {
+        return when (item.itemId){
+            R.id.new_game ->{
+                txtResultado.text = "Nuevo juego"
+                true
+            }
+
+            R.id.help->{
+                txtResultado.text= "Ayuda"
+                true
+            }
+
+            else -> super.onOptionsItemSelected(item)
+        }
+    }
 }

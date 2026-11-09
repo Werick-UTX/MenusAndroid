@@ -13,6 +13,12 @@
         android:background="?attr/colorPrimary"
         app:title="Hoja 3 - Menú Contextual Flotante"
         app:titleTextColor="@android:color/white" />
+    <ImageButton
+        android:id="@+id/btnMenu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="Opciones"
+        android:src="@drawable/arrow_down" />
 
     <TextView
         android:id="@+id/txtResultado"

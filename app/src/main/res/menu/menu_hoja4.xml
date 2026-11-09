@@ -1,4 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <item
+        android:id="@+id/menu_save"
+        android:title="Guardar" />
+
+    <group
+        android:id="@+id/group_colores"
+        android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/opcion_rojo"
+            android:title="Modo Rojo"
+            android:checked="true" />
+
+        <item
+            android:id="@+id/opcion_azul"
+            android:title="Modo Azul" />
+    </group>
+
 </menu>

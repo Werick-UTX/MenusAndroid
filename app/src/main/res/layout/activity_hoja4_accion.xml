@@ -14,6 +14,12 @@
         app:title="Hoja 4 - Modo de acción contextual"
         app:titleTextColor="@android:color/white" />
 
+    <ImageButton
+        android:id="@+id/btnMenu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="Opciones"
+        android:src="@drawable/arrow_down" />
     <TextView
         android:id="@+id/txtResultado"
         android:layout_width="match_parent"
@@ -21,5 +27,6 @@
         android:padding="24dp"
         android:textSize="18sp"
         android:text="Aquí va a aparecer la opción que elijas" />
+
 
 </LinearLayout>
